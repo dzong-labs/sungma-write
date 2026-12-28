@@ -1,10 +1,10 @@
 # Governance
 
-{{Repo}} has one maintainer, Mark Lauter ([@marklauter](https://github.com/marklauter)), who makes the project's decisions.
+Sungma-write has one maintainer, Mark Lauter ([@marklauter](https://github.com/marklauter)), who makes the project's decisions.
 
 ## How decisions are made
 
-- A bug report or a concrete request is an [issue](https://github.com/dzong-labs/{{repo}}/issues). A question, or an idea that isn't a request yet, is a [discussion](https://github.com/dzong-labs/{{repo}}/discussions).
+- A bug report or a concrete request is an [issue](https://github.com/dzong-labs/sungma-write/issues). A question, or an idea that isn't a request yet, is a [discussion](https://github.com/dzong-labs/sungma-write/discussions).
 - A design change is agreed in its issue before code is written, as [CONTRIBUTING.md](CONTRIBUTING.md) asks. The maintainer decides, giving the reasons in the issue.
 - Every change reaches `main` through a pull request that passes CI's required checks. The maintainer decides whether it merges.
 - [ROADMAP.md](ROADMAP.md) records what is planned for the next year and what is not planned. The maintainer changes it as plans change.

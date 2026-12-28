@@ -1,6 +1,6 @@
 # Accessibility
 
-{{Repo}} should be usable by everyone who runs it, builds on it or contributes to it, including people who use a screen reader, a braille display, screen magnification or voice control. For most people that means its output, its error messages and its documentation.
+Sungma-write should be usable by everyone who runs it, builds on it or contributes to it, including people who use a screen reader, a braille display, screen magnification or voice control. For most people that means its output, its error messages and its documentation.
 
 ## Priorities
 
@@ -8,7 +8,7 @@
 - **Errors that say what to do.** An error names the input, what was wrong, and the expected form, so it can be acted on without seeing anything else.
 - **Accessible documentation.** The docs are Markdown in the repository, rendered by GitHub, with a logical heading order, descriptive link text, real lists and tables with headers. A diagram, if one is added, comes with a text description.
 
-{{Repo}} makes no claim of conformance to WCAG or another standard. These priorities are its working goals.
+Sungma-write makes no claim of conformance to WCAG or another standard. These priorities are its working goals.
 
 ## Contributor expectations
 
@@ -24,9 +24,9 @@
 
 ## Reporting accessibility issues
 
-If something in {{Repo}}, its output or its docs is hard or impossible for you to use, please tell us. An accessibility report is expertise, not a complaint.
+If something in Sungma-write, its output or its docs is hard or impossible for you to use, please tell us. An accessibility report is expertise, not a complaint.
 
-1. Open an issue with the [accessibility issue form](https://github.com/dzong-labs/{{repo}}/issues/new?template=accessibility.yml).
+1. Open an issue with the [accessibility issue form](https://github.com/dzong-labs/sungma-write/issues/new?template=accessibility.yml).
 2. Include, when you can:
    - What you were trying to do, and what got in the way.
    - Where: the command, the error, the file or the doc page.
@@ -71,7 +71,7 @@ The maintainer, Mark Lauter, owns accessibility, as [GOVERNANCE.md](GOVERNANCE.m
 - **Output and errors:** any terminal or editor. They are plain text, so they work with terminal screen readers such as Orca, and with NVDA, JAWS or VoiceOver through a terminal emulator.
 - **The documentation:** GitHub's web interface, in any browser and with any assistive technology that GitHub supports.
 
-{{Repo}} has no graphical interface or web pages of its own.
+Sungma-write has no graphical interface or web pages of its own.
 
 ## Known limitations
 
@@ -79,4 +79,4 @@ None known yet. Please open an accessibility issue if you find a barrier.
 
 ## Feedback
 
-Suggestions for this document or for {{Repo}}'s accessibility practices are welcome as an issue or a pull request. Report an active barrier through the issue form above.
+Suggestions for this document or for Sungma-write's accessibility practices are welcome as an issue or a pull request. Report an active barrier through the issue form above.

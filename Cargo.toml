@@ -1,13 +1,13 @@
 [package]
-name = "{{crate}}"
+name = "sungma-write"
 version = "0.1.0"
 edition = "2024"
-description = "{{description}}"
+description = "Sungma's Write service: stores facts and namespaces, each write whole and at a revision of its own"
 license = "Apache-2.0"
-repository = "https://github.com/dzong-labs/{{repo}}"
+repository = "https://github.com/dzong-labs/sungma-write"
 exclude = ["/.github", "/.githooks", "/.vscode", "/docs", "/scripts"]
 
-# {{Repo}}'s own code is safe Rust, tests included; only dependencies may use
+# Sungma-write's own code is safe Rust, tests included; only dependencies may use
 # unsafe.
 [lints.rust]
 unsafe_code = "forbid"
