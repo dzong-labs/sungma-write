@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "{{crate}}"
+name = "sungma-write"
 version = "0.1.0"

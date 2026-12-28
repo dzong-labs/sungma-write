@@ -1,4 +1,4 @@
-//! {{description}}
+//! Sungma's Write service: stores facts and namespaces, each write whole and at a revision of its own
 
 /// The crate's version, as Cargo.toml sets it.
 #[must_use]

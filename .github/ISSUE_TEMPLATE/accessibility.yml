@@ -1,11 +1,11 @@
 name: Accessibility barrier
-description: Something in {{Repo}}, its output or its docs is hard or impossible for you to use.
+description: Something in Sungma-write, its output or its docs is hard or impossible for you to use.
 labels: [accessibility]
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for reporting this. You never need to describe a disability or share personal information. [ACCESSIBILITY.md](https://github.com/dzong-labs/{{repo}}/blob/main/ACCESSIBILITY.md) says how reports are handled.
+        Thank you for reporting this. You never need to describe a disability or share personal information. [ACCESSIBILITY.md](https://github.com/dzong-labs/sungma-write/blob/main/ACCESSIBILITY.md) says how reports are handled.
   - type: textarea
     id: task
     attributes:
