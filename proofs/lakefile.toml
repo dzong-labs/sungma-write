@@ -1,0 +1,6 @@
+name = "sungma-write-proofs"
+defaultTargets = ["SungmaWrite"]
+
+[[lean_lib]]
+name = "SungmaWrite"
+globs = ["SungmaWrite", "SungmaWrite.+"]

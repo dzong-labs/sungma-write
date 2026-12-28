@@ -5,7 +5,7 @@ edition = "2024"
 description = "Sungma's Write service: stores facts and namespaces, each write whole and at a revision of its own"
 license = "Apache-2.0"
 repository = "https://github.com/dzong-labs/sungma-write"
-exclude = ["/.github", "/.githooks", "/.vscode", "/docs", "/scripts"]
+exclude = ["/.github", "/.githooks", "/.vscode", "/docs", "/proofs", "/scripts"]
 
 # Sungma-write's own code is safe Rust, tests included; only dependencies may use
 # unsafe.
